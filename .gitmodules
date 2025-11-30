@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Diablodadayu/voice_assistant_backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Diablodadayu/voice_assistant_frontend.git
